@@ -1,2 +1,2 @@
-Team Name:
-Team Member:
+Team Name: Epic Squad
+Team Member: Garrick, OtherMe
